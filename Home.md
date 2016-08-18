@@ -24,7 +24,6 @@
 + [Website](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Website)
 + Event Hubs
 + Stream Analytics
-+ Cloud Service
-This is a worker role that aggregates new purchase data and retrains the machine learning model recurrently.
++ Cloud Service: This is a worker role that aggregates new purchase data and retrains the machine learning model recurrently.
 + PowerBI
 
