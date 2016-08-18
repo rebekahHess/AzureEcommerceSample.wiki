@@ -24,12 +24,6 @@ The recommendations manager allows you to manage the entire recommendations pipe
     + Deletes all data currently in Recommendations.dbo.PurchaseDataRaw.
 
 ### Manage Machine Learning Model:
-
-### Get Recommendations from ML Model:
-
-### Upload New Data & Retrain ML Model:
-
-
 ```CSharp
 //---Machine Learning Model Scripts---
 Console.WriteLine("Enter 5 to create a new model, upload data, and train model.");
@@ -37,11 +31,16 @@ Console.WriteLine("Enter 6 to print all current models.");
 Console.WriteLine("Enter 7 to delete all current models.");
 Console.WriteLine("Enter 8 to delete a model by modelid.");
 Console.WriteLine("Enter 9 to print all builds for a model.");
-
+```
+### Get Recommendations from ML Model:
+```CSharp
 //---Get Recommendations from Machine Learning Model---
 Console.WriteLine("Enter 10 to generate & store batch recommendations for all products.");
 Console.WriteLine("Enter 11 to get recommendations for a single product.");
+```
 
+### Upload New Data & Retrain ML Model:
+```CSharp
 //---Retrain Machine Learning Model with New Data---
 Console.WriteLine("Enter 12 to upload a new usage file and retrain ML model.");
 Console.WriteLine("Enter 13 to add new items to catalog and publish to ML model.");
