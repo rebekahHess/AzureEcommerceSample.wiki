@@ -17,7 +17,7 @@ events you send to the event hub.
 ![](./Images/EventSimulatorSending.png)
 
 ## Recommendations Manager
-The recommendations manager allows you to manage the entire recommendations pipeline, starting with the raw data, up to caching recommendations in SQL for the website.
+The recommendations manager allows you to manage the entire recommendations pipeline, starting with the raw data, up to caching recommendations in SQL for the website. It uses the [RecommendationsManager API](https://github.com/arjunn11/RecommendationsScript/)
 
 ### Manage Training Data:
 - Export product data from ProductContext SQL DB into catalog.csv file.
