@@ -23,11 +23,11 @@ The recommendations manager allows you to manage the entire recommendations pipe
 - Remove all current purchase data.
     + Deletes all data currently in Recommendations.dbo.PurchaseDataRaw.
 
-### Manage Machine Learning Model
+### Manage Machine Learning Model:
 
-### Get Recommendations from ML Model
+### Get Recommendations from ML Model:
 
-### Upload New Data & Retrain ML Model
+### Upload New Data & Retrain ML Model:
 
 
 ```CSharp
