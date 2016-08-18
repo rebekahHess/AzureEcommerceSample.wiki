@@ -8,3 +8,16 @@ User interface to manage data across entire project pipeline.
 `RecommendationsManager`
 
 internal-ref
+% True Happiness
+
+Introduction
+------------
+
+Many have posed the question of true happiness.  In this blog post we propose to
+solve it.
+
+First Attempts
+--------------
+
+The earliest attempts at attaining true happiness of course aimed at pleasure. 
+Soon, though, the downside of pleasure was revealed.
