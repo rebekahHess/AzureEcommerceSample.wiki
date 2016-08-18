@@ -1,9 +1,15 @@
 
 ## ProductContext
+The tables in ProductContext are automatically generated when the website is first built, after a connection string is provided in the Web.config file. The Categories table is used to display the categories bar on the website, and the Products table is used to display all products on the e-commerce site.
 ### Categories Table Definition
 ![](./Images/Categories.PNG)
 ### Products Table Definition
 ![](./Images/Products.PNG)
+## RecTest
+RecTest needs to be manually created and should contain a single Purchases table with the following table definition:
+### Purchases Table Definition
+![](./Images/Purchases.PNG)
+The Count field in this table is used to determine top sellers to display on the home page, indicating number of times purchased. This field is automatically updated with each purchase that occurs on the site.
 ## Recommendations
 ### 
 
