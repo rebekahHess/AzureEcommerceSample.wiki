@@ -20,7 +20,7 @@ events you send to the event hub.
 The recommendations manager allows you to manage the entire recommendations pipeline, starting with the raw data, up to caching recommendations in SQL for the website.
 
 ### Manage Training Data:
-- Export product data from SQL into catalog.csv file.
+- Export product data from ProductContext SQL DB into catalog.csv file.
 - Export purchase data into usage.csv file.
     + Formats and inserts new purchase data from Recommendations.dbo.PurchaseDataRaw into a CSV file.
 - Remove all current purchase data.
