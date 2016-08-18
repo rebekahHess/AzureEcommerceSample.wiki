@@ -18,7 +18,7 @@ events you send to the event hub.
 ## RecommendationsManager
 The recommendations manager allows you to manage the entire recommendations pipeline, starting with the raw data, up to caching recommendations in SQL for the website.
 
-# Functions:
+### Functions:
 - Export product data into catalog.csv file.
 
 
