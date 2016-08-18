@@ -5,15 +5,37 @@ User interface to manage data across entire project pipeline.
 + [[EventSimulator|Introduction]]: Simulates usage of e-commerce website by generating both click and purchase events and sending it through event hubs into the data pipeline.
 + RecommendationsManager: Manages recommendations stuff.
 
-test
-test
-test
-test
-test
-test
-test
-test
-testfgh
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+
 Introduction
 ------------
 
@@ -25,20 +47,33 @@ First Attempts
 
 The earliest attempts at attaining true happiness of course aimed at pleasure. 
 Soon, though, the downside of pleasure was revealed.
+t
 
-test
-test
-test
-test
-test
-test
-test
-test
-test
-test
-test
-test
-test
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+t
+
+
 test
 
 
