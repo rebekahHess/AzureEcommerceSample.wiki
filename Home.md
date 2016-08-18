@@ -9,11 +9,11 @@
 ### Website
  * [Node.js](https://nodejs.org/en/download/) - Make sure node is added to path.
  * [Typescript](http://www.typescriptlang.org/docs/tutorial.html) - `npm install -g typescript`
+ * [Visual Studio 2015](https://www.visualstudio.com/)
 
 ## Building
  1. Install prerequisites
- 2. Run `\configure.ps1`
- <br>This will download submodules. 
+ 2. Run `\configure.ps1` - This will download submodules. 
  3. Open `\WingtipToys\WingtipToys.sln`
  4. Build Solution
  ## Deploying
