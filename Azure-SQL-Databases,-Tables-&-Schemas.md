@@ -12,6 +12,10 @@ This database should be automatically deployed in the ARM template included with
 The Count field in this table is used to determine top sellers to display on the home page, indicating number of times purchased. This field is automatically updated with each purchase that occurs on the site.
 ## Recommendations
 This database should be automatically deployed in the ARM template included with this project.
-Recommendations stores a variety of tables required for the back-end recommendations system (used by the [Recommendations Manager](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Data-Management-Interface#recommendationsmanager) and Cloud Service for retraining.
-### 
+Recommendations stores a variety of tables required for the back-end recommendations system (used by the [Recommendations Manager](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Data-Management-Interface#recommendationsmanager) and [Cloud Service](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Cloud-Service).
+### PurchaseDataRaw
+This stores all of the raw data for purchases that are generated on the website or by the event simulator.
+
+### PurchaseDataCache
+### ItemRecommendations
 
