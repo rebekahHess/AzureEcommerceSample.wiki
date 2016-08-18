@@ -7,9 +7,8 @@
 # Getting Started and Setup
 ## Prerequisites
 ### Website
- * [Node.js](https://nodejs.org/en/download/)
- * [Typescript](http://www.typescriptlang.org/docs/tutorial.html) 
-   <br>`npm install -g typescript`
+ * [Node.js](https://nodejs.org/en/download/) - Make sure node is added to path.
+ * [Typescript](http://www.typescriptlang.org/docs/tutorial.html) - `npm install -g typescript`
 ## Building
  1. Install prerequisites
  2. Run `\configure.ps1`
