@@ -7,8 +7,6 @@ User interface to manage data across entire project pipeline.
 
 `RecommendationsManager`
 
-internal-ref
-% True Happiness
 
 Introduction
 ------------
