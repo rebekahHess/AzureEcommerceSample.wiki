@@ -22,3 +22,5 @@ The example web application is an e-commerce site displaying technology products
 Within `ProductContext` is a Categories table used to store information on the types of products in the Products table. The category bar on the website pulls information from this table. In addition, the home page displays top sellers for certain major categories using JavaScript in the `Default.aspx` file. These categories can be changed by altering the headings and using different CategoryId's from the Category table as input to the displayCategory JavaScript function.
 ## Product Page Recommendations
 The Recommendations database should be used to store product-specific recommendations, determined as ouput of the Azure ML model.
+
+![](./Images/Recommendation.PNG)
