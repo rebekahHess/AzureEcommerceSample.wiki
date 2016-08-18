@@ -16,10 +16,15 @@ Recommendations stores a variety of tables required for the back-end recommendat
 ### PurchaseDataRaw
 This stores all of the raw data for purchases that are generated on the website or by the event simulator.
 `CREATE TABLE [dbo].[ItemRecommendations] (
+
     [ProductId] NVARCHAR (50) NOT NULL,
+
     [RecOne]    NVARCHAR (50) NULL,
+
     [RecTwo]    NVARCHAR (50) NULL,
+
     [RecThree]  NVARCHAR (50) NULL,
+
     PRIMARY KEY CLUSTERED ([ProductId] ASC)
 );`
 ### PurchaseDataCache
