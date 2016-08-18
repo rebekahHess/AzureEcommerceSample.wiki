@@ -16,23 +16,24 @@ events you send to the event hub.
 
 
 ### RecommendationsManager
+```CSharp
+//---Prepare/Manage Training Data---
+Console.WriteLine("Enter 2 to delete all purchase data.");
+Console.WriteLine("Enter 3 to export product data into catalog.csv file");
+Console.WriteLine("Enter 4 to export purchase data into usage.csv file");
 
-                //---Prepare/Manage Training Data---
-                Console.WriteLine("Enter 2 to delete all purchase data.");
-                Console.WriteLine("Enter 3 to export product data into catalog.csv file");
-                Console.WriteLine("Enter 4 to export purchase data into usage.csv file");
+//---Machine Learning Model Scripts---
+Console.WriteLine("Enter 5 to create a new model, upload data, and train model.");
+Console.WriteLine("Enter 6 to print all current models.");
+Console.WriteLine("Enter 7 to delete all current models.");
+Console.WriteLine("Enter 8 to delete a model by modelid.");
+Console.WriteLine("Enter 9 to print all builds for a model.");
 
-                //---Machine Learning Model Scripts---
-                Console.WriteLine("Enter 5 to create a new model, upload data, and train model.");
-                Console.WriteLine("Enter 6 to print all current models.");
-                Console.WriteLine("Enter 7 to delete all current models.");
-                Console.WriteLine("Enter 8 to delete a model by modelid.");
-                Console.WriteLine("Enter 9 to print all builds for a model.");
+//---Get Recommendations from Machine Learning Model---
+Console.WriteLine("Enter 10 to generate & store batch recommendations for all products.");
+Console.WriteLine("Enter 11 to get recommendations for a single product.");
 
-                //---Get Recommendations from Machine Learning Model---
-                Console.WriteLine("Enter 10 to generate & store batch recommendations for all products.");
-                Console.WriteLine("Enter 11 to get recommendations for a single product.");
-
-                //---Retrain Machine Learning Model with New Data---
-                Console.WriteLine("Enter 12 to upload a new usage file and retrain ML model.");
-                Console.WriteLine("Enter 13 to add new items to catalog and publish to ML model.");
+//---Retrain Machine Learning Model with New Data---
+Console.WriteLine("Enter 12 to upload a new usage file and retrain ML model.");
+Console.WriteLine("Enter 13 to add new items to catalog and publish to ML model.");
+```
