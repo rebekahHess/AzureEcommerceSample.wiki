@@ -20,9 +20,8 @@
 ## Deploying
 
 # Project Components
-(***link each of these to separate page?).
 + [Data Management Interface](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Data-Management-Interface) 
-+ Website
++ [Website](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Website)
 + Event Hubs
 + Stream Analytics
 + Cloud Service
