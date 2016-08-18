@@ -11,7 +11,6 @@ You can specify how many events per second you send as well as what event type o
 events you send to the event hub.
 
 ![](./Images/EventSimulatorSettings.png)
-
 ![](./Images/EventSimulatorSending.png)
 
 
