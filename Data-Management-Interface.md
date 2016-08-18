@@ -1,11 +1,11 @@
-## Overview
-User interface to manage data across entire project pipeline.
+# Overview
+The Data Management interface is an interactive GUI to allow management of data across the entire e-commerce pipeline. The interface is made up of two components.
 
 **Components**:
 + [Event Simulator](#eventsimulator): Simulates usage of e-commerce website by generating both click and purchase events and sending it through event hubs into the data pipeline.
-+ [Recommendations Manager](#recommendationsmanager): Manages recommendations stuff.
++ [Recommendations Manager](#recommendationsmanager): Manages each stage of process to generate product recommendations.
 
-### EventSimulator
+## EventSimulator
 The event simulator allows you to generate simulated data quickly for your website.
 You can specify how many events per second you send as well as what type of
 events you send to the event hub.
@@ -15,7 +15,13 @@ events you send to the event hub.
 
 
 
-### RecommendationsManager
+## RecommendationsManager
+The recommendations manager allows you to manage the entire recommendations pipeline, starting with the raw data, up to caching recommendations in SQL for the website.
+
+# Functions:
+- Export product data into catalog.csv file.
+
+
 ```CSharp
 //---Prepare/Manage Training Data---
 Console.WriteLine("Enter 2 to delete all purchase data.");
