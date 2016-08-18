@@ -13,21 +13,24 @@ events you send to the event hub.
 ![](./Images/EventSimulatorSettings.png)
 ![](./Images/EventSimulatorSending.png)
 
-
-
 ## RecommendationsManager
 The recommendations manager allows you to manage the entire recommendations pipeline, starting with the raw data, up to caching recommendations in SQL for the website.
 
-### Functions:
-- Export product data into catalog.csv file.
+### Manage Training Data:
+- Export product data from SQL into catalog.csv file.
+- Export purchase data into usage.csv file.
+    + Formats and inserts new purchase data from Recommendations.dbo.PurchaseDataRaw into a CSV file.
+- Remove all current purchase data.
+    + Deletes all data currently in Recommendations.dbo.PurchaseDataRaw.
+
+### Manage Machine Learning Model
+
+### Get Recommendations from ML Model
+
+### Upload New Data & Retrain ML Model
 
 
 ```CSharp
-//---Prepare/Manage Training Data---
-Console.WriteLine("Enter 2 to delete all purchase data.");
-Console.WriteLine("Enter 3 to export product data into catalog.csv file");
-Console.WriteLine("Enter 4 to export purchase data into usage.csv file");
-
 //---Machine Learning Model Scripts---
 Console.WriteLine("Enter 5 to create a new model, upload data, and train model.");
 Console.WriteLine("Enter 6 to print all current models.");
