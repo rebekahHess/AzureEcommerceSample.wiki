@@ -21,7 +21,7 @@
 
 # Project Components
 (***link each of these to separate page?).
-+ Data Management Interface 
++ [Data Management Interface](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Data-Management-Interface) 
 + Website
 + Event Hubs
 + Stream Analytics
