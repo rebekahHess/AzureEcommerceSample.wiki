@@ -1,14 +1,17 @@
-## Database Set-up for the Website
-Create empty Azure SQL Databases using the Azure portal with names "DefaultConnection", "ProductContext", and "RecTest", then modify the Web.config file to contain the following lines of code. The "Recommendations" database is used for output of the Azure ML Model and can also be initialized here as an empty database. Fill in the connectionString field with the connection string of the corresponding database.
+## Database Set-up
+1. Create empty Azure SQL Databases using the Azure portal with names "DefaultConnection", "ProductContext", and "RecTest". The "Recommendations" database is used for output of the Azure ML Model and can also be initialized here as an empty database.
+2.  Modify the Web.config file to contain the following lines of code: 
 
-    <configuration>
-        <connectionStrings>
-            <add name="DefaultConnection" connectionString="" providerName="System.Data.SqlClient" />
-            <add name="ProductContext" connectionString="" providerName="System.Data.SqlClient" />
-            <add name="RecTest" connectionString="" providerName="System.Data.SqlClient" />
-            <add name="Recommendations" connectionString="" providerName="System.Data.SqlClient" />
-        </connectionStrings>
-    </configuration>
+        <configuration>
+            <connectionStrings>
+                <add name="DefaultConnection" connectionString="" providerName="System.Data.SqlClient" />
+                <add name="ProductContext" connectionString="" providerName="System.Data.SqlClient" />
+                <add name="RecTest" connectionString="" providerName="System.Data.SqlClient" />
+                <add name="Recommendations" connectionString="" providerName="System.Data.SqlClient" />
+            </connectionStrings>
+        </configuration>
+
+3. Fill in the connectionString field with the connection string of the corresponding database, found on the Azure portal.
 
 DefaultConnection and ProductContext are initialized with the correct tables and schema when the website is first built. The Products table under ProductContext is used to store information on all products displayed on the site and can be modified by the website owner. RecTest is updated upon each purchase and contains counts of purchased products, used to display top sellers on the Home Page.
 ## Modifying Home Page Recommendations
