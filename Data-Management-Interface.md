@@ -2,8 +2,8 @@
 User interface to manage data across entire project pipeline.
 
 **Components**:
-+ [Event Simulator](#EventSimulator): Simulates usage of e-commerce website by generating both click and purchase events and sending it through event hubs into the data pipeline.
-+ [Recommendations Manager](#RecommendationsManager): Manages recommendations stuff.
++ [Event Simulator](#eventsimulator): Simulates usage of e-commerce website by generating both click and purchase events and sending it through event hubs into the data pipeline.
++ [Recommendations Manager](#recommendationsmanager): Manages recommendations stuff.
 
 ### EventSimulator
 
