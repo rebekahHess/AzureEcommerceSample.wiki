@@ -16,14 +16,12 @@
  2. Run `\configure.ps1` - This will download submodules. 
  3. Open `\WingtipToys\WingtipToys.sln`
  4. Build Solution
- ## Deploying
+
+## Deploying
 # Event Hubs
 # Stream Analytics
-# Recommendations Backend 
-
-Machine Learning: Cognitive Services Recommendations API
-Worker Role: Aggregating new purchase data and retraining machine learning model.
-Blob Storage: Store recommendations cache.
-
-# Click Data + PowerBI
+# Data Management Interface 
+# Cloud Service
+This is a worker role that aggregates new purchase data and retrains the machine learning model recurrently.
+# PowerBI
 
