@@ -16,7 +16,7 @@ events you send to the event hub.
 ![](./Images/EventSimulatorSettings.png)
 ![](./Images/EventSimulatorSending.png)
 
-## RecommendationsManager
+## Recommendations Manager
 The recommendations manager allows you to manage the entire recommendations pipeline, starting with the raw data, up to caching recommendations in SQL for the website.
 
 ### Manage Training Data:
