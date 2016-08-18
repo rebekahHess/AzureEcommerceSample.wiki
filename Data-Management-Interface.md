@@ -8,47 +8,24 @@ User interface to manage data across entire project pipeline.
 ### EventSimulator
 
 
-To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
-To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
-To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
-To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
-To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
-To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
-To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
-
-
 ### RecommendationsManager
 
-To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
+                //---Prepare/Manage Training Data---
+                Console.WriteLine("Enter 2 to delete all purchase data.");
+                Console.WriteLine("Enter 3 to export product data into catalog.csv file");
+                Console.WriteLine("Enter 4 to export purchase data into usage.csv file");
+
+                //---Machine Learning Model Scripts---
+                Console.WriteLine("Enter 5 to create a new model, upload data, and train model.");
+                Console.WriteLine("Enter 6 to print all current models.");
+                Console.WriteLine("Enter 7 to delete all current models.");
+                Console.WriteLine("Enter 8 to delete a model by modelid.");
+                Console.WriteLine("Enter 9 to print all builds for a model.");
+
+                //---Get Recommendations from Machine Learning Model---
+                Console.WriteLine("Enter 10 to generate & store batch recommendations for all products.");
+                Console.WriteLine("Enter 11 to get recommendations for a single product.");
+
+                //---Retrain Machine Learning Model with New Data---
+                Console.WriteLine("Enter 12 to upload a new usage file and retrain ML model.");
+                Console.WriteLine("Enter 13 to add new items to catalog and publish to ML model.");
