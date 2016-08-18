@@ -1,4 +1,4 @@
-# Overview
+## Overview
 The Data Management interface is an interactive GUI to allow management of data across the entire e-commerce pipeline. The interface is made up of two components.
 
 **Components**:
