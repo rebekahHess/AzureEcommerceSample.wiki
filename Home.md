@@ -21,11 +21,11 @@
 
 # Project Components
 (***link each of these to separate page?).
-**+ Data Management Interface **
-**+ Website**
-**+ Event Hubs**
-**+ Stream Analytics**
-**+ Cloud Service**
++ Data Management Interface 
++ Website
++ Event Hubs
++ Stream Analytics
++ Cloud Service
 This is a worker role that aggregates new purchase data and retrains the machine learning model recurrently.
-**+ PowerBI**
++ PowerBI
 
