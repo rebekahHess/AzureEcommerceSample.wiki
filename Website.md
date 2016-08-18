@@ -16,5 +16,7 @@
 DefaultConnection and ProductContext are initialized with the correct tables and schema when the website is first built. The Products table under ProductContext is used to store information on all products displayed on the site and can be modified by the website owner. RecTest is updated upon each purchase and contains counts of purchased products, used to display top sellers on the Home Page.
 ## Modifying Home Page Recommendations
 Within ProductContext is a Categories table used to store information on the types of products in the Products table. The category bar on the website pulls information from this table. In addition, the home page displays top sellers for certain major categories using JavaScript in the Default.aspx file. These categories can be changed by altering the headings and using different CategoryId's from the Category table as input to the displayCategory JavaScript function.
+
+![](./Images/HomePage.png)
 ## Product Page Recommendations
 The Recommendations database should be used to store product-specific recommendations, determined as ouput of the Azure ML model.
