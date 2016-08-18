@@ -6,7 +6,7 @@ The Data Management interface is an interactive GUI to allow management of data 
 + [Recommendations Manager](#recommendationsmanager): Manages each stage of process to generate product recommendations.
 
 Flowchart (components highlighted in blue):
-![](./Images/DataManagementInterfaceFlowchart.png)
+![](./Images/DataManagementInterface.png)
 
 ## EventSimulator
 The event simulator allows you to generate simulated data quickly for your website.
