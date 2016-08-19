@@ -33,6 +33,8 @@ After purchase data is sent through [Event Hubs and Stream Analytics](https://gi
 
     *If planning to also generate user-to-item recommendations for your Recommendations build, and/or generate FBT recommendations, you will need to add code to generate batch recommendations for these, as well as add additional SQL tables in the Recommendations database to cache these recommendations.
 
+### Retraining the ML Model
++ If new products have been added, or new purchase data is available, the model can be retrained. 
 ##Recommendations Manager
 
 The Recommendations Manager allows you to manage the entire recommendations pipeline step-by-step. It contains the [Recommendations Manager API] (https://github.com/arjunn11/RecommendationsScript/blob/master/RecommendationsManager.cs) and a [console interface](#console-interface) to interact with it.
