@@ -19,9 +19,9 @@
 ## Deploying
 
 # Project Components
-+ [Data Management Interface](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Data-Management-Interface) 
++ [Data Management Interface (Backend)](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Data-Management-Interface) 
++ [Cloud Service (Backend)](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Cloud-Service)
 + [Website](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Website)
 + [Event Hubs & Stream Analytics](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Event-Hubs-&-Stream-Analytics)
-+ [Cloud Service](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Cloud-Service)
 + [PowerBI](https://github.com/rebekahHess/AzureEcommerceSample/wiki/PowerBI)
 
