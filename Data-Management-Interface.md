@@ -22,8 +22,7 @@ The Recommendations Manager allows you to manage the entire recommendations pipe
 ### Manage Training Data:
 - Export product data from ProductContext SQL DB into catalog.csv file.
 - Export purchase data from PurchaseDataRaw into a CSV file.
-- Remove all current purchase data.
-    + Deletes all data currently in Recommendations.dbo.PurchaseDataRaw.
+- Remove all current purchase data from [SQL](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#purchasedataraw).
 
 ### Manage Machine Learning Model:
 ```CSharp
