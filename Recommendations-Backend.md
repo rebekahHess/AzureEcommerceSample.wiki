@@ -1,14 +1,22 @@
+##Recommendations Backend Overview
+After purchase data is sent through [Event Hubs and Stream Analytics](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Event-Hubs-&-Stream-Analytics), and stored in [dbo.PurchaseDataRaw] (https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#purchasedataraw), the backend system uses it to generate recommendations.
+
+###Prepare Training Data
++ Product data is exported from the [Products DB](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#productcontext) into a file called [catalog.csv](https://github.com/arjunn11/RecommendationsScript/blob/master/Resources/catalog.csv).
+
++ All purchase data is exported from [dbo.PurchaseDataRaw](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#purchasedataraw). into a file called [usage.csv](https://github.com/arjunn11/RecommendationsScript/blob/master/Resources/usage.csv).
+
+###Azure Machine Learning
++ A machine learning model is created using the [Cognitive Services Recommendations API](https://www.microsoft.com/cognitive-services/en-us/recommendations-api). 
++ The usage.csv and catalog.csv files are uploaded to the model and a Recommendations build is generated. Both files must be formatted according to the [documentation](https://azure.microsoft.com/en-us/documentation/articles/cognitive-services-recommendations-collecting-data/).
+
+4. ...
+
+
 Flowchart (components highlighted in blue):
 ![](./Images/DataManagementInterface.png)
 
 The Recommendations Manager allows you to manage the entire recommendations pipeline. It contains the [Recommendations Manager API] (https://github.com/arjunn11/RecommendationsScript/blob/master/RecommendationsManager.cs) and a [console interface](#console-interface) to interact with it.
-
-##Recommendations Backend Overview
-After purchase data is sent through [Event Hubs and Stream Analytics](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Event-Hubs-&-Stream-Analytics), and stored in [dbo.PurchaseDataRaw] (https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#purchasedataraw), the backend system uses it to generate recommendations.
-
-1. Product data is exported from the [Products DB](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#productcontext) into a file called [catalog.csv](https://github.com/arjunn11/RecommendationsScript/blob/master/Resources/catalog.csv).
-
-2. All purchase data is exported from [dbo.PurchaseDataRaw](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#purchasedataraw). into a file called [usage.csv](https://github.com/arjunn11/RecommendationsScript/blob/master/Resources/usage.csv).
 
 ##Console Interface
 [Code](https://github.com/arjunn11/RecommendationsScript/blob/master/ConsoleApp.cs)
