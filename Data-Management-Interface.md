@@ -2,13 +2,13 @@
 The Data Management interface is an interactive GUI to allow management of data across the entire e-commerce pipeline. The interface is made up of two components.
 
 **Components**:
-+ [Recommendations Manager](#recommendationsmanager): Manages back-end processes to generate product recommendations.
++ [Recommendations Manager](#recommendations-manager): Manages back-end processes to generate product recommendations.
 + [Event Simulator](#eventsimulator): Simulates usage of e-commerce website by generating both click and purchase events and sending it through event hubs into the data pipeline.
 
 Flowchart (components highlighted in blue):
 ![](./Images/DataManagementInterface.png)
 
-## RecommendationsManager
+## Recommendations Manager
 The Recommendations Manager allows you to manage the entire recommendations pipeline. It uses the Recommendations Manager API. Click [here](https://github.com/arjunn11/RecommendationsScript/) for the GitHub repo containing all API classes.
 
 ### Prepare Training Data:
