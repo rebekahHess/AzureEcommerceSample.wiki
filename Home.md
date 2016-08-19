@@ -26,8 +26,8 @@ The goal is to provide owners of e-commerce sites a template demonstrating how t
 + [Databases](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas)
 + [PowerBI](https://github.com/rebekahHess/AzureEcommerceSample/wiki/PowerBI)
 + [Data Management Interface (Backend)](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Data-Management-Interface) 
-    * Event Simulator
-    * Recommendations Manager
+    - Event Simulator
+    - Recommendations Manager
 + [Cloud Service (Backend)](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Cloud-Service)
 
 [![https://gyazo.com/6c7f3717f58b3b79f344ffbc93c03757](https://i.gyazo.com/6c7f3717f58b3b79f344ffbc93c03757.png)](https://gyazo.com/6c7f3717f58b3b79f344ffbc93c03757)
