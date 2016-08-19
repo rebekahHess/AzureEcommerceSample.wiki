@@ -1,8 +1,11 @@
 Flowchart (components highlighted in blue):
 ![](./Images/DataManagementInterface.png)
 
-## Recommendations Manager
-The Recommendations Manager is a console interface that allows you to manage the entire recommendations pipeline. It uses the [Recommendations Manager API](https://github.com/arjunn11/RecommendationsScript/blob/master/RecommendationsManager.cs).
+The Recommendations Manager allows you to manage the entire recommendations pipeline. 
+
+Components:
++ [Console Interface](https://github.com/arjunn11/RecommendationsScript/blob/master/ConsoleApp.cs)
++ [Recommendations Manager API] (https://github.com/arjunn11/RecommendationsScript/blob/master/RecommendationsManager.cs)
 
 ### Prepare Training Data:
 - Export product data from the [Products DB](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#productcontext) into catalog.csv file.
