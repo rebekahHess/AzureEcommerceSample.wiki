@@ -26,7 +26,7 @@ The Recommendations Manager allows you to manage the entire recommendations pipe
     + Deletes all data currently in Recommendations.dbo.PurchaseDataRaw.
 
 ### Manage Machine Learning Model:
-```SQL
+```CSharp
 //---Machine Learning Model Scripts---
 Console.WriteLine("Enter 5 to create a new model, upload data, and train model.");
 Console.WriteLine("Enter 6 to print all current models.");
