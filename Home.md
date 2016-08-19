@@ -1,5 +1,5 @@
 # Project Overview
-This project was created by [Arjun Narayan](github.com/arjunn11), Jon Seaman, and Rebekah Hess for the Summer 2016 Explore Internship at Microsoft on the Azure Service Bus team.
+This project was created by [Arjun Narayan](www.github.com/arjunn11), Jon Seaman, and Rebekah Hess for the Summer 2016 Explore Internship at Microsoft on the Azure Service Bus team.
 
 AzureEcommerceSample is an end-to-end e-commerce analytics platform that generates product recommendations using machine learning and provides the site owner with PowerBI dashboards to visualize purchase and click data from the website.
 
