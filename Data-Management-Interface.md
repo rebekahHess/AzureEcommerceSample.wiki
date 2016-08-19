@@ -3,7 +3,7 @@ The Data Management interface is an interactive GUI to allow management of data 
 
 **Components**:
 + [Event Simulator](#eventsimulator): Simulates usage of e-commerce website by generating both click and purchase events and sending it through event hubs into the data pipeline.
-+ [Recommendations Manager](#recommendationsmanager): Manages each stage of process to generate product recommendations.
++ [Recommendations Manager](#recommendationsmanager): Manages back-end processes to generate product recommendations.
 
 Flowchart (components highlighted in blue):
 ![](./Images/DataManagementInterface.png)
