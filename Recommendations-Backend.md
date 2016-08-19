@@ -30,6 +30,7 @@ After purchase data is sent through [Event Hubs and Stream Analytics](https://gi
 ###Generating Product Recommendations
 + Once the machine learning model has been created, recommendations are generated for all products in the catalog. Given your product catalog might be immense, the recommendations are generated in batches of 10,000 via the Recommendations API, and uploaded to the [ItemRecommendations](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#itemrecommendations) SQL table. 
 + The batch recommendations process is detailed [here](https://azure.microsoft.com/en-us/documentation/articles/cognitive-services-recommendations-batch-scoring/)]. The input file is automatically generated using the content in the Products database. Everything is managed in the BatchRecommendationsManager() method in both the Recommendations Manager and Cloud Service.
+
     *If planning to also generate user-to-item recommendations for your Recommendations build, and/or generate FBT recommendations, you will need to add code to generate batch recommendations for these, as well as add additional SQL tables in the Recommendations database to cache these recommendations.
 
 ##Recommendations Manager
