@@ -8,7 +8,7 @@ The Data Management interface is an interactive GUI to allow management of data 
 Flowchart (components highlighted in blue):
 ![](./Images/DataManagementInterface.png)
 
-## Recommendations Manager
+## RecommendationsManager
 The Recommendations Manager allows you to manage the entire recommendations pipeline. It uses the Recommendations Manager API. Click [here](https://github.com/arjunn11/RecommendationsScript/) for the GitHub repo containing all API classes.
 
 ### Prepare Training Data:
