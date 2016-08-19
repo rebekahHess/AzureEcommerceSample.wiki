@@ -38,7 +38,7 @@ After purchase data is sent through [Event Hubs and Stream Analytics](https://gi
 + If new products have been added, or new purchase data is available, the model can be retrained. The Cloud Service automatically aggregates new data from [PurchaseDataRaw](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#purchasedataraw), retrains the current ML model, and generates batch recommendations. The Recommendations Manager provides functionality to manually upload new usage or catalog data, retrain the model, and generate new batch recommendations. New products must be manually uploaded using the Recommendations Manager and isn't done automatically in the Cloud Service.
 
 ##Recommendations Manager
-[Code](https://github.com/arjunn11/RecommendationsScript)
+[Code](https://github.com/arjunn11/RecommendationsScript/blob/master/RecommendationsManager.cs)
 
 The Recommendations Manager allows you to manage the entire recommendations pipeline step-by-step and interact with the Cognitive Service Recommendations API. A [console interface](#console-interface) is provided to interact with it.
 
