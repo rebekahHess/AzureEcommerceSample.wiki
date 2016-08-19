@@ -15,9 +15,12 @@ This database should be automatically deployed in the ARM template included with
 Recommendations stores a variety of tables required for the back-end recommendations system (used by the [Recommendations Manager](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Data-Management-Interface#recommendationsmanager) and [Cloud Service](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Cloud-Service).
 ### PurchaseDataRaw
 This stores all of the raw data for purchases that are generated on the website or by the event simulator. Data is deleted once it is uploaded to the machine learning model.
+
 ![](./Images/PurchaseDataRaw.png)
 ### PurchaseDataCache
 Stores historical purchase data for [PowerBI dashboard](https://github.com/rebekahHess/AzureEcommerceSample/wiki/PowerBI). Same schema as PurchaseDataRaw.
 ### ItemRecommendations
-Caches recommendations for all items in product catalog. ![](./Images/ItemRecommendations.png)
+Caches recommendations for all items in product catalog. 
+
+![](./Images/ItemRecommendations.png)
 
