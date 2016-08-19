@@ -4,7 +4,7 @@
 
 [Console App](#console-app)
 
-[Cloud Service: Retraining Machine Learning Model]
+[Cloud Service: Retraining Machine Learning Model](#cloud-service-retraining-machine-learning-model)
 
 Flowchart (components highlighted in blue):
 ![](./Images/DataManagementInterface.png)
