@@ -24,7 +24,7 @@ The Recommendations Manager allows you to manage the entire recommendations pipe
 - Print all builds for a model.
 
 ### Get Recommendations from ML Model:
-- Generate and [store](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#itemrecommendations) batch recommendations for all products.
+- Generate and store batch recommendations for all products.
 - Get recommendations for a single product by ProductId.
 
 ### Upload New Data & Retrain ML Model:
