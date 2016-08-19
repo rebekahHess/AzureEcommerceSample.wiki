@@ -22,7 +22,7 @@
 + [Website](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Website)
 + [Event Hubs & Stream Analytics](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Event-Hubs-&-Stream-Analytics)
 + [PowerBI](https://github.com/rebekahHess/AzureEcommerceSample/wiki/PowerBI)
-+ Databases
++ [Databases](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas)
 + [Data Management Interface (Backend)](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Data-Management-Interface) 
 + [Cloud Service (Backend)](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Cloud-Service)
 
