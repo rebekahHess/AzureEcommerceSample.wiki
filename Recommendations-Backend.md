@@ -39,3 +39,7 @@ The Recommendations Manager allows you to manage the entire recommendations pipe
 ### Upload New Data & Retrain ML Model:
 - Upload a new usage file and retrain ML model.
 - Add new products to catalog and publish to ML model.
+
+## Cloud Service: Retraining Machine Learning Model
+
+This a worker role that is deployed as a cloud service on Azure to recurrently aggregate new purchase data, retrain the machine learning model, and cache new recommendations for all products.
