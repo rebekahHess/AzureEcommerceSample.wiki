@@ -24,25 +24,17 @@ The Recommendations Manager allows you to manage the entire recommendations pipe
 - Export purchase data from [dbo.PurchaseDataRaw](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#purchasedataraw). into usage.csv file.
 - Remove all current purchase data from [dbo.PurchaseDataRaw](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#purchasedataraw).
 
-### Manage Machine Learning Model:
-```CSharp
-//---Machine Learning Model Scripts---
-Console.WriteLine("Enter 5 to create a new model, upload data, and train model.");
-Console.WriteLine("Enter 6 to print all current models.");
-Console.WriteLine("Enter 7 to delete all current models.");
-Console.WriteLine("Enter 8 to delete a model by modelid.");
-Console.WriteLine("Enter 9 to print all builds for a model.");
-```
+### Manage Machine Learning Model
+- Create a new machine learning model, upload training data (usage + catalog files), and train model.
+- Print all current models.
+- Delete all current models.
+- Delete a model by modelId.
+- Print all builds for a model.
+
 ### Get Recommendations from ML Model:
-```CSharp
-//---Get Recommendations from Machine Learning Model---
-Console.WriteLine("Enter 10 to generate & store batch recommendations for all products.");
-Console.WriteLine("Enter 11 to get recommendations for a single product.");
-```
+- Generate and [store](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#itemrecommendations) batch recommendations for all products.
+- Get recommendations for a single product by ProductId.
 
 ### Upload New Data & Retrain ML Model:
-```CSharp
-//---Retrain Machine Learning Model with New Data---
-Console.WriteLine("Enter 12 to upload a new usage file and retrain ML model.");
-Console.WriteLine("Enter 13 to add new items to catalog and publish to ML model.");
-```
+- Upload a new usage file and retrain ML model.
+- Add new products to catalog and publish to ML model.
