@@ -1,6 +1,9 @@
 [Overview](#recommendations-backend-overview)
+
 [Recommendations Manager](#recommendations-manager)
+
 [Console App](#console-app)
+
 [Cloud Service: Retraining Machine Learning Model]
 
 Flowchart (components highlighted in blue):
