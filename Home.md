@@ -22,8 +22,6 @@ The goal is to provide owners of e-commerce sites a template demonstrating how t
 
 # Project Components
 
-[![https://gyazo.com/6c7f3717f58b3b79f344ffbc93c03757](https://i.gyazo.com/6c7f3717f58b3b79f344ffbc93c03757.png)](https://gyazo.com/6c7f3717f58b3b79f344ffbc93c03757)
-
 **Front-end:**
 + [Website](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Website)
 + [PowerBI](https://github.com/rebekahHess/AzureEcommerceSample/wiki/PowerBI)
@@ -38,3 +36,5 @@ The goal is to provide owners of e-commerce sites a template demonstrating how t
 
 **Databases:**
 + [Databases](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas)
+
+[![https://gyazo.com/6c7f3717f58b3b79f344ffbc93c03757](https://i.gyazo.com/6c7f3717f58b3b79f344ffbc93c03757.png)](https://gyazo.com/6c7f3717f58b3b79f344ffbc93c03757)
