@@ -23,8 +23,8 @@ The goal is to provide owners of e-commerce sites a template demonstrating how t
 # Project Components
 + [Website](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Website)
 + [Event Hubs & Stream Analytics](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Event-Hubs-&-Stream-Analytics)
-+ [PowerBI](https://github.com/rebekahHess/AzureEcommerceSample/wiki/PowerBI)
 + [Databases](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas)
++ [PowerBI](https://github.com/rebekahHess/AzureEcommerceSample/wiki/PowerBI)
 + [Data Management Interface (Backend)](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Data-Management-Interface) 
 + [Cloud Service (Backend)](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Cloud-Service)
 
