@@ -21,13 +21,12 @@ The Recommendations Manager allows you to manage the entire recommendations pipe
 
 ### Manage Training Data:
 - Export product data from ProductContext SQL DB into catalog.csv file.
-- Export purchase data into usage.csv file.
-    + Formats and inserts new purchase data from Recommendations.dbo.PurchaseDataRaw into a CSV file.
+- Export purchase data from PurchaseDataRaw into a CSV file.
 - Remove all current purchase data.
     + Deletes all data currently in Recommendations.dbo.PurchaseDataRaw.
 
 ### Manage Machine Learning Model:
-```CSharp
+```SQL
 //---Machine Learning Model Scripts---
 Console.WriteLine("Enter 5 to create a new model, upload data, and train model.");
 Console.WriteLine("Enter 6 to print all current models.");
