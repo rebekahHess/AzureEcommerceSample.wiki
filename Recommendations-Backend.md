@@ -1,3 +1,11 @@
+[Overview](#recommendations-backend-overview)
+[Recommendations Manager](#recommendations-manager)
+[Console App](#console-app)
+[Cloud Service: Retraining Machine Learning Model]
+
+Flowchart (components highlighted in blue):
+![](./Images/DataManagementInterface.png)
+
 ##Recommendations Backend Overview
 After purchase data is sent through [Event Hubs and Stream Analytics](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Event-Hubs-&-Stream-Analytics), and stored in [dbo.PurchaseDataRaw] (https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#purchasedataraw), the backend system uses it to generate recommendations. The [Cognitive Services Recommendations API](https://www.microsoft.com/cognitive-services/en-us/recommendations-api) is used for working with machine learning models.
 
@@ -14,9 +22,7 @@ After purchase data is sent through [Event Hubs and Stream Analytics](https://gi
 
 4. ...
 
-
-Flowchart (components highlighted in blue):
-![](./Images/DataManagementInterface.png)
+##Recommendations Manager
 
 The Recommendations Manager allows you to manage the entire recommendations pipeline. It contains the [Recommendations Manager API] (https://github.com/arjunn11/RecommendationsScript/blob/master/RecommendationsManager.cs) and a [console interface](#console-interface) to interact with it.
 
