@@ -33,8 +33,7 @@ The goal is to provide owners of e-commerce sites a template demonstrating how t
 **Simulation/Testing:**
 + [Event Simulator](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Event-Simulator)
 
-Databases:
-+ [Databases](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas)
+[Databases](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas)
 
 
 [![https://gyazo.com/6c7f3717f58b3b79f344ffbc93c03757](https://i.gyazo.com/6c7f3717f58b3b79f344ffbc93c03757.png)](https://gyazo.com/6c7f3717f58b3b79f344ffbc93c03757)
