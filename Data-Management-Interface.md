@@ -3,7 +3,7 @@ The Data Management interface is an interactive GUI to allow management of data 
 
 **Components**:
 + [Recommendations Manager](#recommendations-manager): Manages back-end processes to generate product recommendations.
-+ [Event Simulator](#eventsimulator): Simulates usage of e-commerce website by generating both click and purchase events and sending it through event hubs into the data pipeline.
++ [Event Simulator](#event-simulator): Simulates usage of e-commerce website by generating both click and purchase events and sending it through event hubs into the data pipeline.
 
 Flowchart (components highlighted in blue):
 ![](./Images/DataManagementInterface.png)
@@ -31,7 +31,7 @@ The Recommendations Manager allows you to manage the entire recommendations pipe
 - Upload a new usage file and retrain ML model.
 - Add new products to catalog and publish to ML model.
 
-## EventSimulator
+## Event Simulator
 The event simulator allows you to generate simulated data quickly for your website.
 You can specify how many events per second you send as well as what type of
 events you send to the event hub.
