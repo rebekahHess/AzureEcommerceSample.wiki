@@ -16,13 +16,22 @@ Recommendations stores a variety of tables required for the back-end recommendat
 ### PurchaseDataRaw
 This stores all of the raw data for purchases that are generated on the website or by the event simulator. Data is deleted once it is uploaded to the machine learning model.
 
-![](./Images/PurchaseDataRaw.png)
+```SQL
+CREATE TABLE [dbo].[PurchaseDataRaw] (
+    [UniqueId]  INT           IDENTITY (1, 1) NOT NULL,
+    [OrderId]   INT           NOT NULL,
+    [UserId]    NVARCHAR (50) NOT NULL,
+    [ProductId] NVARCHAR (50) NOT NULL,
+    [Price]     INT           NOT NULL,
+    [Quantity]  INT           NOT NULL,
+    [Time]      DATETIME      NOT NULL,
+    PRIMARY KEY CLUSTERED ([UniqueId] ASC)
+);
+```
 ### PurchaseDataCache
 Stores historical purchase data for [PowerBI dashboard](https://github.com/rebekahHess/AzureEcommerceSample/wiki/PowerBI). Same schema as PurchaseDataRaw.
 ### ItemRecommendations
 Caches recommendations for all items in product catalog. 
-
-![](./Images/ItemRecommendations.png)
 
 ```SQL
 CREATE TABLE [dbo].[ItemRecommendations] (
