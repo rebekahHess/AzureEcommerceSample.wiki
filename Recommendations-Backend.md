@@ -65,4 +65,5 @@ The Recommendations Manager allows you to manage the entire recommendations pipe
 
 ## Cloud Service: Retraining Machine Learning Model
 [Code](https://github.com/arjunn11/EcommerceRecommendationsBackend)
+
 This a worker role that is deployed as a cloud service on Azure to recurrently aggregate new purchase data, retrain the machine learning model, and cache new recommendations for all products.
