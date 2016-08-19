@@ -25,7 +25,7 @@ After purchase data is sent through [Event Hubs and Stream Analytics](https://gi
 
     *NOTE: If planning to generate multiple builds, the Recommendations Manager and Cloud Service code must be updated as    they currently work with only the Recommendations build. Make sure to remove the code to delete old builds in the RetrainModel() method of [RecommendationsManager.cs](https://github.com/arjunn11/RecommendationsScript/blob/master/RecommendationsManager.cs) and the [Cloud Service](https://github.com/arjunn11/EcommerceRecommendationsBackend). Also make sure to update the [batch recommendations process](#generating-product-recommendations).
 
-+ The Recommendations Manager should allow you to perform most necessary operations to interact with the Recommendations API, but if other operations are needed, look at the [API Reference](https://westus.dev.cognitive.microsoft.com/docs/services/Recommendations.V4.0/operations/56f30d77eda5650db055a3db)
++ The Recommendations Manager should allow you to perform most necessary operations to interact with the Recommendations API, but if other operations are needed, look at the [API Reference](https://westus.dev.cognitive.microsoft.com/docs/services/Recommendations.V4.0/operations/56f30d77eda5650db055a3db).
 
 ###Generating Product Recommendations
 + Once the machine learning model has been created, recommendations are generated for all products in the catalog. Given your product catalog might be immense, the recommendations are generated in batches of 10,000 via the Recommendations API, and uploaded to the [ItemRecommendations](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#itemrecommendations) SQL table. 
