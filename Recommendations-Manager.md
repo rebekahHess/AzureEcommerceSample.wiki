@@ -1,7 +1,7 @@
 Flowchart (components highlighted in blue):
 ![](./Images/DataManagementInterface.png)
 
-The Recommendations Manager allows you to manage the entire recommendations pipeline. It contains the [Recommendations Manager API] (https://github.com/arjunn11/RecommendationsScript/blob/master/RecommendationsManager.cs) and a [console interface](#console-interface) to interfact with it.
+The Recommendations Manager allows you to manage the entire recommendations pipeline. It contains the [Recommendations Manager API] (https://github.com/arjunn11/RecommendationsScript/blob/master/RecommendationsManager.cs) and a [console interface](#console-interface) to interact with it.
 
 ##Recommendations Backend Overview
 
