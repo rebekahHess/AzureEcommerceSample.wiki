@@ -21,13 +21,12 @@ After purchase data is sent through [Event Hubs and Stream Analytics](https://gi
 
 ###Azure Machine Learning
 + A machine learning model is created using the [Cognitive Services Recommendations API](https://www.microsoft.com/cognitive-services/en-us/recommendations-api). 
-+ The usage.csv and catalog.csv files are uploaded to the model and a Recommendations build is generated. 
-
-4. ...
++ The usage.csv and catalog.csv files are uploaded to the model and a Recommendations build is generated. Multiple builds can be generated to get different types of recommendations from the model. The documentation [here](https://azure.microsoft.com/en-us/documentation/articles/cognitive-services-recommendations-buildtypes/) goes over the different builds.
++ The Recommendations Manager should allow you to perform most necessary operations to interact with the Recommendations API, but if other operations are needed, look at the [API Reference](https://westus.dev.cognitive.microsoft.com/docs/services/Recommendations.V4.0/operations/56f30d77eda5650db055a3db)
 
 ##Recommendations Manager
 
-The Recommendations Manager allows you to manage the entire recommendations pipeline. It contains the [Recommendations Manager API] (https://github.com/arjunn11/RecommendationsScript/blob/master/RecommendationsManager.cs) and a [console interface](#console-interface) to interact with it.
+The Recommendations Manager allows you to manage the entire recommendations pipeline step-by-step. It contains the [Recommendations Manager API] (https://github.com/arjunn11/RecommendationsScript/blob/master/RecommendationsManager.cs) and a [console interface](#console-interface) to interact with it.
 
 ##Console Interface
 [Code](https://github.com/arjunn11/RecommendationsScript/blob/master/ConsoleApp.cs)
