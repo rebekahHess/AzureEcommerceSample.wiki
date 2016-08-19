@@ -29,12 +29,13 @@ After purchase data is sent through [Event Hubs and Stream Analytics](https://gi
 
 ###Generating Product Recommendations
 + Once the machine learning model has been created, recommendations are generated for all products in the catalog. Given your product catalog might be immense, the recommendations are generated in batches of 10,000 via the Recommendations API, and uploaded to the [ItemRecommendations](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#itemrecommendations) SQL table. 
-+ The batch recommendations process is detailed [here](https://azure.microsoft.com/en-us/documentation/articles/cognitive-services-recommendations-batch-scoring/)]. The input file is automatically generated using the content in the Products database. Everything is managed in the BatchRecommendationsManager() method in both the Recommendations Manager and Cloud Service.
++ The batch recommendations process is detailed [here](https://azure.microsoft.com/en-us/documentation/articles/cognitive-services-recommendations-batch-scoring/)]. The input file is automatically generated using the content in the [Products Database](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#productcontext). Everything is managed in the BatchRecommendationsManager() method in both the Recommendations Manager and Cloud Service.
 
-    *If planning to also generate user-to-item recommendations for your Recommendations build, and/or generate FBT recommendations, you will need to add code to generate batch recommendations for these, as well as add additional SQL tables in the Recommendations database to cache these recommendations.
+    *If planning to also generate user-to-item recommendations for your Recommendations build, and/or generate FBT recommendations, you will need to add code to generate batch recommendations for these, as well as add additional SQL tables in the [Recommendations Database](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#recommendations) to cache these recommendations.
 
 ### Retraining the ML Model
-+ If new products have been added, or new purchase data is available, the model can be retrained. 
++ If new products have been added, or new purchase data is available, the model can be retrained. The Cloud Service automatically aggregates new data from [PurchaseDataRaw](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#purchasedataraw), retrains the current ML model, and generates batch recommendations. The Recommendations Manager provides functionality to manually upload new usage or catalog data, retrain the model, and generate new batch recommendations. New products must be manually uploaded using the Recommendations Manager and isn't done automatically in the Cloud Service.
+
 ##Recommendations Manager
 
 The Recommendations Manager allows you to manage the entire recommendations pipeline step-by-step. It contains the [Recommendations Manager API] (https://github.com/arjunn11/RecommendationsScript/blob/master/RecommendationsManager.cs) and a [console interface](#console-interface) to interact with it.
