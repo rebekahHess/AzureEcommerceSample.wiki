@@ -27,12 +27,15 @@ Front-end:
 
 Back-end:
 + [Event Hubs & Stream Analytics](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Event-Hubs-&-Stream-Analytics)
-+ [Databases](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas)
 + [Recommendations Manager](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Recommendations-Manager)
 + [Recommendations Cloud Service](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Recommendations-Cloud-Service)
 
 Simulation/Testing:
 + [Event Simulator](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Event-Simulator)
+
+Databases:
++ [Databases](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas)
+
 
 [![https://gyazo.com/6c7f3717f58b3b79f344ffbc93c03757](https://i.gyazo.com/6c7f3717f58b3b79f344ffbc93c03757.png)](https://gyazo.com/6c7f3717f58b3b79f344ffbc93c03757)
 
