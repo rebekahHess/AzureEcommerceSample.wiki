@@ -24,3 +24,13 @@ Caches recommendations for all items in product catalog.
 
 ![](./Images/ItemRecommendations.png)
 
+```SQL
+CREATE TABLE [dbo].[ItemRecommendations] (
+    [ProductId] NVARCHAR (50) NOT NULL,
+    [RecOne]    NVARCHAR (50) NULL,
+    [RecTwo]    NVARCHAR (50) NULL,
+    [RecThree]  NVARCHAR (50) NULL,
+    PRIMARY KEY CLUSTERED ([ProductId] ASC)
+);
+
+```
