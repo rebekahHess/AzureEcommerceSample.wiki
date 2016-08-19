@@ -24,5 +24,5 @@
 + Event Hubs
 + Stream Analytics
 + [Cloud Service](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Cloud-Service)
-+ PowerBI
++ [PowerBI](https://github.com/rebekahHess/AzureEcommerceSample/wiki/PowerBI)
 
