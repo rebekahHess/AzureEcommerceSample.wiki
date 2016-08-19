@@ -8,9 +8,8 @@ After purchase data is sent through [Event Hubs and Stream Analytics](https://gi
 
 1. Product data is exported from the [Products DB](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#productcontext) into a file called [catalog.csv](https://github.com/arjunn11/RecommendationsScript/blob/master/Resources/catalog.csv).
 
-2. All purchase data is exported from [dbo.PurchaseDataRaw](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#purchasedataraw). into a file called [usage.csv]((https://github.com/arjunn11/RecommendationsScript/blob/master/Resources/usage.csv)).
+2. All purchase data is exported from [dbo.PurchaseDataRaw](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#purchasedataraw). into a file called [usage.csv](https://github.com/arjunn11/RecommendationsScript/blob/master/Resources/usage.csv).
 
- A CSV file called [catalog.csv] is generated to 
 ##Console Interface
 [Code](https://github.com/arjunn11/RecommendationsScript/blob/master/ConsoleApp.cs)
 ### Prepare Training Data:
