@@ -25,15 +25,12 @@ The goal is to provide owners of e-commerce sites a template demonstrating how t
 **Front-end:**
 + [Website](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Website)
 + [PowerBI](https://github.com/rebekahHess/AzureEcommerceSample/wiki/PowerBI)
-
 **Back-end:**
 + [Event Hubs & Stream Analytics](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Event-Hubs-&-Stream-Analytics)
 + [Recommendations Manager](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Recommendations-Manager)
 + [Recommendations Cloud Service](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Recommendations-Cloud-Service)
-
 **Simulation/Testing:**
 + [Event Simulator](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Event-Simulator)
-
 **Databases:**
 + [Databases](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas)
 
