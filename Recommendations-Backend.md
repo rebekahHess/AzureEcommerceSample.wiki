@@ -13,11 +13,11 @@ Flowchart (components highlighted in blue):
 After purchase data is sent through [Event Hubs and Stream Analytics](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Event-Hubs-&-Stream-Analytics), and stored in [dbo.PurchaseDataRaw] (https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#purchasedataraw), the backend system uses it to generate recommendations. The [Cognitive Services Recommendations API](https://www.microsoft.com/cognitive-services/en-us/recommendations-api) is used for working with machine learning models.
 
 ###Prepare Training Data
-+ Two files, usage.csv and catalog.csv, are required to create and train a machine learning model. Both files must be formatted according to the [documentation](https://azure.microsoft.com/en-us/documentation/articles/cognitive-services-recommendations-collecting-data/). The Recommendations Manager and Cloud Service automatically generate properly formatted CSV files.
++ Two files, usage.csv and catalog.csv, are required to create and train a machine learning model ([schema](https://azure.microsoft.com/en-us/documentation/articles/cognitive-services-recommendations-collecting-data/)).
 
-+ Product data is exported from the [Products Database](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#productcontext) into a file called [catalog.csv](https://github.com/arjunn11/RecommendationsScript/blob/master/Resources/catalog.csv).
++ Product data is exported from the [Products Database](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#productcontext) into [catalog.csv](https://github.com/arjunn11/RecommendationsScript/blob/master/Resources/catalog.csv).
 
-+ All purchase data is exported from [dbo.PurchaseDataRaw](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#purchasedataraw). into a file called [usage.csv](https://github.com/arjunn11/RecommendationsScript/blob/master/Resources/usage.csv).
++ All purchase data is exported from [dbo.PurchaseDataRaw](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas#purchasedataraw). into [usage.csv](https://github.com/arjunn11/RecommendationsScript/blob/master/Resources/usage.csv).
 
 ###Azure Machine Learning
 + A machine learning model is created using the [Cognitive Services Recommendations API](https://www.microsoft.com/cognitive-services/en-us/recommendations-api). 
