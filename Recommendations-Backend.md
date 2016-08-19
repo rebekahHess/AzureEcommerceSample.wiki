@@ -39,7 +39,7 @@ After purchase data is sent through [Event Hubs and Stream Analytics](https://gi
 
 ##Recommendations Manager
 
-The Recommendations Manager allows you to manage the entire recommendations pipeline step-by-step. It contains the [Recommendations Manager API] (https://github.com/arjunn11/RecommendationsScript/blob/master/RecommendationsManager.cs) and a [console interface](#console-interface) to interact with it.
+The Recommendations Manager allows you to manage the entire recommendations pipeline step-by-step. It contains the [Recommendations Manager class] (https://github.com/arjunn11/RecommendationsScript/blob/master/RecommendationsManager.cs) and a [console interface](#console-interface) to interact with it.
 
 ##Console Interface
 [Code](https://github.com/arjunn11/RecommendationsScript/blob/master/ConsoleApp.cs)
