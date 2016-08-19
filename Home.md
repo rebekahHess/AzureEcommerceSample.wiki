@@ -5,8 +5,6 @@ AzureEcommerceSample is an end-to-end e-commerce analytics platform that generat
 
 The goal is to provide owners of e-commerce sites a template demonstrating how they can use various Azure services to build a full-stack analytics platform for their website. This repo can be used as a code sample for how to implement and use different Azure services together, or can be easily [built and deployed](#getting-started-and-setup).
 
-[![https://gyazo.com/6c7f3717f58b3b79f344ffbc93c03757](https://i.gyazo.com/6c7f3717f58b3b79f344ffbc93c03757.png)](https://gyazo.com/6c7f3717f58b3b79f344ffbc93c03757)
-
 # Getting Started and Setup
 ## Prerequisites
 ### Website
@@ -29,4 +27,6 @@ The goal is to provide owners of e-commerce sites a template demonstrating how t
 + [Databases](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas)
 + [Data Management Interface (Backend)](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Data-Management-Interface) 
 + [Cloud Service (Backend)](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Cloud-Service)
+
+[![https://gyazo.com/6c7f3717f58b3b79f344ffbc93c03757](https://i.gyazo.com/6c7f3717f58b3b79f344ffbc93c03757.png)](https://gyazo.com/6c7f3717f58b3b79f344ffbc93c03757)
 
