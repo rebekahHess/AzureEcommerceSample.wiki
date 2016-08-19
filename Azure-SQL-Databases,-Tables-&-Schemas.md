@@ -17,5 +17,6 @@ Recommendations stores a variety of tables required for the back-end recommendat
 This stores all of the raw data for purchases that are generated on the website or by the event simulator.
 ![](./Images/PurchaseDataRaw.PNG)
 ### PurchaseDataCache
+Stores historical purchase data for [PowerBI dashboard](https://github.com/rebekahHess/AzureEcommerceSample/wiki/PowerBI).
 ### ItemRecommendations
-
+Caches recommendations for all items in product catalog.
