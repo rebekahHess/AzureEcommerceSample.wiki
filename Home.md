@@ -28,7 +28,7 @@ The goal is to provide owners of e-commerce sites a template demonstrating how t
 
 **Back-end:**
 + [Event Hubs & Stream Analytics](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Event-Hubs-&-Stream-Analytics)
-+ [Recommendations Manager](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Recommendations-Backend)
++ [Recommendations Backend](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Recommendations-Backend)
 
 **Simulation/Testing:**
 + [Event Simulator](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Event-Simulator)
