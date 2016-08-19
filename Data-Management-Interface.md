@@ -1,5 +1,5 @@
 ## Overview
-The Data Management interface allows management of data across the entire e-commerce pipeline. The interface is made up of two components.
+The Data Management Interface allows management of data across the entire e-commerce pipeline. The interface is made up of two components.
 
 **Components**:
 + [Recommendations Manager](#recommendations-manager): Manages back-end processes to generate product recommendations.
