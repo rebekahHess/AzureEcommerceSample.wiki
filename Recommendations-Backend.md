@@ -67,9 +67,9 @@ The Recommendations Manager allows you to manage the entire recommendations pipe
 ### Administrative Tasks
 - Set buildId for session.
 - Set modelId for session.
-- Set buildId, modelId and accountKey in SQL for the worker role.
+- Set modelId and accountKey in SQL for the worker role.
 
 ## Cloud Service: Retraining Machine Learning Model
 [Code](https://github.com/arjunn11/EcommerceRecommendationsBackend)
 
-This a worker role that is deployed as a cloud service on Azure to recurrently aggregate new purchase data, retrain the machine learning model, and cache new recommendations for all products. ***Make sure to set (and/or update) the buildId, modelId and accountKey in SQL using the Recommendation Manager.
+This a worker role that is deployed as a cloud service on Azure to recurrently aggregate new purchase data, retrain the machine learning model, and cache new recommendations for all products. ***Make sure to set (and/or update) the modelId and accountKey in SQL using the Recommendation Manager.
