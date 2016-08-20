@@ -13,8 +13,8 @@ The goal is to provide owners of e-commerce website with a template demonstratin
 
 ## Building
  1. Install prerequisites
- 1. Clone repo `git clone 
- 2. Run `\configure.ps1` - This will download submodules and typescript.
+ 1. Clone repo 
+ 2. Run `\Scripts\configure.ps1` - This will download submodules and typescript.
  3. Open `\WingtipToys\WingtipToys.sln`
  4. Build Solution
 
