@@ -18,7 +18,19 @@ The goal is to provide owners of e-commerce website with a template demonstratin
  3. Open `\WingtipToys\WingtipToys.sln`
  4. Build Solution
 
-## Deploying
+## Deploying to Azure
+
+1. Install [Azure Powershell](https://github.com/Azure/azure-powershell)
+1. Run `Scripts\deploy.ps1`
+   * This will deploy the sql server, sql databases, the stream analytics job with
+   outputs connected as well as the storage. It will not set up database schemas
+   or connect an event hub to the stream analytics input.
+2. Setup Stream analytics event hub input.
+   * The input name for the event hub should be `EventInput`.
+3. Setup Cognitive services account.
+4. Setup the database schemas.
+5. Optional: Best Buy Data
+
 
 # Project Components
 
