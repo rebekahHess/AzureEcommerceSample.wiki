@@ -68,3 +68,13 @@ CREATE TABLE [dbo].[ItemRecommendations] (
 );
 
 ```
+##ClickDataRaw
+###Click Data
+Stores the raw click data from the website. Used for the [PowerBI Dashboard](https://github.com/rebekahHess/AzureEcommerceSample/wiki/PowerBI).
+```SQL
+CREATE TABLE [dbo].[ClickData] (
+   [UniqueId] NVARCHAR (50) NOT NULL,
+   ...
+   PRIMARY KEY CLUSTERED ([UniqueId] ASC)
+
+```
