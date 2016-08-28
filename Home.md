@@ -27,8 +27,8 @@ The goal is to provide owners of e-commerce website with a template demonstratin
    or connect an event hub to the stream analytics input.
 2. Setup Stream analytics event hub input.
    * The input name for the event hub should be `EventInput`.
-3. Setup Cognitive services account.
-4. Setup the database schemas.
+3. Setup Cognitive services account in the Azure portal and select the Recommendations API.
+4. Setup the database tables using the [schemas](https://github.com/rebekahHess/AzureEcommerceSample/wiki/Azure-SQL-Databases,-Tables-&-Schemas).
 5. Optional: Best Buy Data
 
 
